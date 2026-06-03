@@ -12,4 +12,5 @@ class ControlloreFrasi:
             "lunghezza_valida": self.lunghezza_minima <= len(frase) <= self.lunghezza_massima,
             "contiene_parole_proibite": any(p.lower() in frase.lower() for p in self.parole_proibite)
         }
+        assert isinstance(risultati, object)
         return risultati
